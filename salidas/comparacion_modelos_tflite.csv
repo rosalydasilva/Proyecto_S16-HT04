@@ -1,0 +1,5 @@
+Modelo,Tamaño (KB),Precisión (%),Tiempo promedio (ms)
+Float32,883.33,99.0,0.3907
+Dynamic Range,228.07,98.9,0.6667
+Float16,445.11,99.0,0.8657
+INT8,230.7,98.9,0.7001

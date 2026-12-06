@@ -1,0 +1,7 @@
+Gesto N°,Movimiento real,Movimiento detectado,LED
+1,quieto,quieto,APAGADO
+2,quieto,quieto,APAGADO
+3,golpe,golpe,ENCENDIDO
+4,golpe,golpe,ENCENDIDO
+5,flexion,flexion,ENCENDIDO
+6,flexion,flexion,ENCENDIDO
